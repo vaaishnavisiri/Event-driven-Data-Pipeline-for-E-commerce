@@ -181,5 +181,5 @@ DATASET_ID=ecommerce_pipeline
 <li>Google Cloud BigQuery support</li>
 </ul>
 
-<p align="center">💡 Built with ❤️ by <strong>Vishnu Vardhan</strong> for Data Engineering Enthusiasts</p>
+<p align="center">💡 Built with ❤️ by <strong>Siri Vaishnavi</strong> for Data Engineering Enthusiasts</p>
 
