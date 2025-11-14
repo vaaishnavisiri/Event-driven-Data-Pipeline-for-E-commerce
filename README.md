@@ -20,7 +20,6 @@
   <li>Provide dashboards for actionable insights.</li>
 </ul>
 
-<p>The pipeline supports <strong>sessionization</strong> and <strong>SCD Type 2</strong> for historical tracking of dimensions.</p>
 
 <hr>
 
@@ -111,7 +110,7 @@ Streamlit Dashboard (Visualizations)
 </ul>
 
 <h3>Clone & Install</h3>
-<pre><code>git clone https://github.com/Vishnukothapalle/Event-driven-Data-Pipeline-for-E-commerce.git
+<pre><code>git clone https://github.com/vaaishnavisiri/Event-driven-Data-Pipeline-for-E-commerce
 cd Event-driven-Data-Pipeline-for-E-commerce
 pip install -r requirements.txt
 </code></pre>
@@ -124,10 +123,10 @@ DATASET_ID=ecommerce_pipeline
 
 <h3>Run the Pipeline</h3>
 <ul>
-<li>Ingest to Bronze: <code>python scripts/ingest_bronze.py</code></li>
-<li>Transform to Silver: <code>python scripts/etl_silver.py</code></li>
-<li>Aggregate to Gold: <code>python scripts/aggregate_gold.py</code></li>
-<li>Launch Dashboard: <code>streamlit run app/dashboard.py</code></li>
+<li>Ingest to Bronze: <code>Project/ecom_Bonze_Layer.ipynb</code></li>
+<li>Transform to Silver: <code>Project/ecom_Silver_Layer.ipynb</code></li>
+<li>Aggregate to Gold: <code>Project/ecom_Gold_Layer.ipynb</code></li>
+<li>Launch Dashboard: <code>streamlit run app/app.py</code></li>
 </ul>
 
 <h3>Optional Orchestration</h3>
